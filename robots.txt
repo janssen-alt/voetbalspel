@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janssen-alt.github.io/voetbalspel/sitemap.xml
